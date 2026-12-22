@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**ayushmeher2411/ayushmeher2411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Ayush Meher 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Developer | Java | Spring Boot | React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Software Developer passionate about building applications and learning new technologies.
+
+- 🎓 B.Tech in Mechanical Engineering
+- 💻 Completed Java Full Stack training at JSpiders, Bangalore
+- 📚 Currently pursuing PG-DAC at AIT YCP
+- 🌱 Improving my skills in Java, Spring Boot, React and Full Stack Development
+- 🎯 Interested in Software Developer, Java Developer and Backend Developer roles
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, C, C++
+- **Backend:** Spring, Spring Boot, Spring MVC, Spring Security
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Databases:** MySQL, MongoDB
+- **Concepts:** OOP, Data Structures, DBMS, REST APIs
+
+### 🔗 Connect With Me
+
+- **LinkedIn:** [Ayush Meher](https://www.linkedin.com/in/ayush-meher-52aa62230/)
+- **GitHub:** [ayushmeher2411](https://github.com/ayushmeher2411)
